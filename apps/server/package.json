@@ -18,9 +18,9 @@
   },
   "dependencies": {
     "@hono/node-server": "^1.19.5",
-    "@hono/zod-validator": "^0.7.4",
+    "@hono/zod-validator": "^0.9.1",
     "better-sqlite3": "^12.4.1",
-    "drizzle-orm": "^0.44.7",
+    "drizzle-orm": "^0.45.4",
     "hono": "^4.10.0",
     "zod": "^3.25.76"
   },
@@ -30,7 +30,7 @@
     "@types/node": "^22.18.0",
     "drizzle-kit": "^0.31.5",
     "tsup": "^8.5.0",
-    "tsx": "^4.20.6",
+    "tsx": "^4.23.16",
     "vitest": "^3.2.4"
   }
 }
